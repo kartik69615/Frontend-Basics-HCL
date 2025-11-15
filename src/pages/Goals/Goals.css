@@ -1,0 +1,187 @@
+.goals-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.goals-header {
+  margin-bottom: 30px;
+}
+
+.goals-header h1 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.goals-subtitle {
+  color: #666;
+  font-size: 16px;
+}
+
+.log-goal-card {
+  margin-bottom: 30px;
+}
+
+.log-goal-card h2 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.log-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.select-field {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+  font-family: inherit;
+  background-color: white;
+  cursor: pointer;
+  transition: border-color 0.3s ease;
+}
+
+.select-field:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+.goals-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.goal-tracker-card {
+  padding: 20px;
+}
+
+.goal-tracker-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.goal-tracker-header h3 {
+  margin: 0;
+  color: #333;
+  text-transform: capitalize;
+}
+
+.goal-target {
+  font-size: 14px;
+  color: #666;
+}
+
+.goal-current {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  margin-bottom: 15px;
+}
+
+.current-value {
+  font-size: 32px;
+  font-weight: bold;
+  color: #333;
+}
+
+.current-unit {
+  font-size: 16px;
+  color: #666;
+}
+
+.progress-bar-container {
+  width: 100%;
+  height: 25px;
+  background-color: #e9ecef;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.progress-bar {
+  height: 100%;
+  transition: width 0.3s ease;
+  border-radius: 12px;
+}
+
+.progress-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.progress-percentage {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+.progress-text {
+  font-size: 14px;
+  color: #666;
+}
+
+.goal-logs {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #dee2e6;
+}
+
+.goal-logs h4 {
+  margin: 0 0 10px 0;
+  color: #333;
+  font-size: 16px;
+}
+
+.logs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.log-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px;
+  background-color: #f8f9fa;
+  border-radius: 5px;
+}
+
+.log-date {
+  color: #666;
+  font-size: 14px;
+}
+
+.log-value {
+  font-weight: 500;
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+  
+  .goals-grid {
+    grid-template-columns: 1fr;
+  }
+}
+

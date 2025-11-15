@@ -1,0 +1,82 @@
+.health-info-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.health-info-header {
+  margin-bottom: 30px;
+}
+
+.health-info-header h1 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.health-info-subtitle {
+  color: #666;
+  font-size: 16px;
+}
+
+.info-card {
+  margin-bottom: 30px;
+}
+
+.info-card h2 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.info-content {
+  line-height: 1.8;
+}
+
+.info-content section {
+  margin-bottom: 30px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.info-content section:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.info-content h3 {
+  color: #007bff;
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+.info-content p {
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.info-content ul {
+  margin-left: 20px;
+  margin-bottom: 15px;
+}
+
+.info-content li {
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.info-content strong {
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .health-info-container {
+    padding: 15px;
+  }
+  
+  .info-content section {
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+  }
+}
+

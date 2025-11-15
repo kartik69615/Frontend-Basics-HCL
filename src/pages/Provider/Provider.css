@@ -1,0 +1,156 @@
+.provider-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.provider-header {
+  margin-bottom: 30px;
+}
+
+.provider-header h1 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.provider-subtitle {
+  color: #666;
+  font-size: 16px;
+}
+
+.patients-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.patient-card {
+  padding: 20px;
+}
+
+.patient-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.patient-card-header h3 {
+  margin: 0;
+  color: #333;
+}
+
+.compliance-badge {
+  padding: 5px 12px;
+  border-radius: 15px;
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.patient-email {
+  color: #666;
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+.patient-summary {
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #dee2e6;
+}
+
+.patient-summary p {
+  color: #666;
+  font-size: 14px;
+  margin: 0;
+}
+
+.patient-details {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.detail-section {
+  padding-bottom: 20px;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.detail-section:last-child {
+  border-bottom: none;
+}
+
+.detail-section h3 {
+  margin: 0 0 15px 0;
+  color: #333;
+  font-size: 18px;
+}
+
+.compliance-status {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.goal-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.goal-item:last-child {
+  border-bottom: none;
+}
+
+.goal-name {
+  color: #333;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.goal-status-badge,
+.care-status-badge {
+  padding: 4px 10px;
+  border-radius: 12px;
+  color: white;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.care-item {
+  padding: 10px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.care-item:last-child {
+  border-bottom: none;
+}
+
+.care-type {
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.care-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.care-date {
+  color: #666;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .patients-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
